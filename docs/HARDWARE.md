@@ -15,8 +15,8 @@
 | FFmpeg | 9.1 "essentials" build (gyan.dev) for everything; 8.1.3 build (BtbN) for NVENC via `SHAKER_FFMPEG_NVENC` |
 | whisper.cpp | CUDA build with the `ggml-large-v3` model (optional test) |
 
-Not yet tested: Linux on real hardware (CI runs on GitHub's Ubuntu runners once the repository is public), macOS,
-AMD/Intel hardware encoders.
+Also tested on GitHub Actions (Ubuntu with FFmpeg 8.0.1, Windows with FFmpeg 9.1), CPU only; see
+[TEST_RESULTS.md](TEST_RESULTS.md). Not yet tested: Linux on real hardware, macOS, AMD/Intel hardware encoders.
 
 ## NVIDIA NVENC
 

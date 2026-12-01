@@ -1,7 +1,17 @@
 # Test results
 
-Only real runs are listed. Hosted CI has **not** run yet (the repository is not public yet); its results will be
-added here after the first run.
+Only real runs are listed.
+
+## 2026-12-01 — GitHub Actions, first run (commit b9da0d9)
+
+| Job | FFmpeg | Result |
+|---|---|---|
+| ubuntu-latest / Python 3.10 | 8.0.1 (Ubuntu package) | 28 tests: 26 passed, 2 skipped (NVENC, whisper.cpp) |
+| ubuntu-latest / Python 3.12 | 8.0.1 (Ubuntu package) | 28 tests: 26 passed, 2 skipped |
+| windows-latest / Python 3.10 | 9.1 essentials (Chocolatey) | 28 tests: 26 passed, 2 skipped |
+| windows-latest / Python 3.12 | 9.1 essentials (Chocolatey) | 28 tests: 26 passed, 2 skipped |
+
+Hosted runners have no NVIDIA GPU and no whisper.cpp, so those two tests only run on a local machine (below).
 
 ## 2026-12-01 — Windows 11, RTX 5060 Laptop GPU (author's machine)
 
@@ -30,7 +40,7 @@ flags letterbox borders, loud peaks and wrong size; CLI doctor and JSON errors.
 
 ## Not verified yet
 
-- GitHub Actions on Ubuntu and Windows (FFmpeg 6.x on Ubuntu uses the older `-filter_complex_script` option path).
+- FFmpeg 6.x (older `-filter_complex_script` option path): the CI runners have FFmpeg 8.0 and 9.1.
 - macOS, AMD/Intel GPUs, long recordings (> 10 minutes) through this edition.
 - Real lesson footage through this edition (the private studio's version of the same algorithms is used on real
   lessons; this rewrite has only been run on synthetic media).
