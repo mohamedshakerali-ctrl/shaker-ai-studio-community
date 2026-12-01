@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="SHAKER AI STUDIO - Community Edition">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14062B"/>
+      <stop offset="1" stop-color="#2A0E4F"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A855F7"/>
+      <stop offset="1" stop-color="#FFC83D"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <!-- 9:16 frame motif -->
+  <g transform="translate(1010 40)" fill="none" stroke-width="4">
+    <rect x="0" y="0" width="135" height="240" rx="14" stroke="#A855F7"/>
+    <rect x="70" y="30" width="135" height="240" rx="14" stroke="#FFC83D" opacity="0.8"/>
+    <polygon points="122,128 122,172 160,150" fill="#FFC83D" stroke="none"/>
+  </g>
+  <!-- waveform -->
+  <g fill="#A855F7" opacity="0.55">
+    <rect x="80" y="250" width="8" height="20" rx="4"/><rect x="96" y="240" width="8" height="40" rx="4"/>
+    <rect x="112" y="232" width="8" height="56" rx="4"/><rect x="128" y="244" width="8" height="32" rx="4"/>
+    <rect x="144" y="256" width="8" height="8" rx="4"/><rect x="160" y="256" width="8" height="8" rx="4"/>
+    <rect x="176" y="238" width="8" height="44" rx="4"/><rect x="192" y="228" width="8" height="64" rx="4"/>
+    <rect x="208" y="242" width="8" height="36" rx="4"/><rect x="224" y="252" width="8" height="16" rx="4"/>
+  </g>
+  <text x="80" y="120" font-family="Bebas Neue, Impact, Arial Narrow, sans-serif" font-size="88" fill="#FFFFFF" letter-spacing="3">SHAKER AI STUDIO</text>
+  <rect x="80" y="138" width="430" height="6" rx="3" fill="url(#accent)"/>
+  <text x="80" y="188" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="32" font-weight="600" fill="#FFC83D">Community Edition</text>
+  <text x="80" y="226" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#D9CCF0">Open-source video automation for educators and independent creators</text>
+</svg>
